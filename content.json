@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "version": "0.3.0",
+    "approved": "2026-12-18",
+    "lastVerified": "2026-12-19",
+    "site": "https://anujyadav.studio/",
+    "title": "Anuj Yadav | Founder-Operator, Business Transformation and Technology Commercialisation",
+    "description": "Founder-operator who builds, scales, commercialises and transforms technology-led businesses, combining entrepreneurial ownership, commercial judgement, strategic execution and applied AI.",
+    "email": "anujyadav.iitr@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/anuj-yadav-43b30b6b/",
+    "location": "India",
+    "cv": "assets/Anuj_Yadav_Executive_CV.pdf"
+  },
+  "hero": {
+    "name": "Anuj Yadav",
+    "positioning": [
+      "Founder-Operator",
+      "Business Transformation",
+      "Strategic Operations",
+      "Technology Commercialisation",
+      "Applied AI"
+    ],
+    "statement": "I build, scale, commercialise and transform technology-led businesses by combining entrepreneurial ownership, commercial judgement, strategic execution and technology-enabled operating models.",
+    "summary": "A founder-operator with 11+ years of experience, holding a B.Tech from IIT Roorkee and an MBA from IIM Lucknow. As co-founder and COO of Sukriti for more than nine years, I commercialised two IIT-originated technologies into 300+ deployments across seven states, built a 70+ person team and co-led the company's restructuring from non-profit to for-profit. At POD Foundry I now drive programme controls and digital transformation for a modular building venture, and I apply AI to costing, planning and reporting workflows.",
+    "worksIn": "Works in Odoo and Zoho ERP, Microsoft Project, Advanced Excel, AWS IoT Core, Azure DevOps, Claude, Copilot and n8n.",
+    "ctaCv": "Download Executive CV",
+    "ctaLinkedin": "LinkedIn",
+    "ctaContact": "Contact"
+  },
+  "impact": {
+    "heading": "Impact at a glance",
+    "items": [
+      {
+        "id": "imp-deployments",
+        "number": "300+",
+        "label": "Rewater® and Ecomitra® deployments across seven states",
+        "status": "verified"
+      },
+      {
+        "id": "imp-team",
+        "number": "70+",
+        "label": "People in the team built and led",
+        "status": "verified"
+      },
+      {
+        "id": "imp-users",
+        "number": "7M+",
+        "label": "Estimated annual users served",
+        "status": "estimate"
+      },
+      {
+        "id": "imp-funding",
+        "number": "₹3.2 Cr",
+        "label": "R&D grant from Indian Oil Corporation Limited, Startup Innovation Scheme",
+        "status": "verified"
+      },
+      {
+        "id": "imp-pnl",
+        "number": "₹7 Cr+",
+        "label": "P&L owned over more than six years",
+        "status": "verified"
+      },
+      {
+        "id": "imp-patents",
+        "number": "3",
+        "label": "Granted patents",
+        "status": "verified"
+      }
+    ]
+  },
+  "career": {
+    "heading": "Career journey",
+    "chapters": [
+      {
+        "id": "ch-sukriti",
+        "org": "Sukriti",
+        "role": "Co-Founder & COO",
+        "dates": "January 2016 – October 2025",
+        "about": "Technology-led water, sanitation and smart public-infrastructure venture.",
+        "bullets": [
+          {
+            "id": "suk-1",
+            "lead": "Venture creation and commercialisation.",
+            "text": "Commercialised two IIT Roorkee-originated technologies, Rewater® and Ecomitra®, by opening government, PSU and CSR buying channels, reaching 300+ deployments across seven states.",
+            "status": "verified"
+          },
+          {
+            "id": "suk-2",
+            "lead": "Institutional funding.",
+            "text": "Originated and secured a ₹3.2 Cr R&D grant from Indian Oil Corporation Limited under its Startup Innovation Scheme, supporting a patented technology portfolio.",
+            "status": "verified"
+          },
+          {
+            "id": "suk-3",
+            "lead": "Organisational restructuring.",
+            "text": "Co-led the restructuring from a non-profit into a for-profit company, supported by Deloitte-led due diligence, to open the way to commercial scale and external investment.",
+            "status": "verified"
+          },
+          {
+            "id": "suk-4",
+            "lead": "P&L and commercial responsibility.",
+            "text": "Held full P&L responsibility for more than six years (₹7 Cr+) and prepared 15+ techno-commercial proposals for government programmes, Smart City SPVs and PSUs.",
+            "status": "verified"
+          },
+          {
+            "id": "suk-5",
+            "lead": "Organisation and operating systems.",
+            "text": "Led a 70+ person organisation and built the operating system for 200+ live sites, giving leadership visibility of delivery, cost and quality through KPI and MIS reporting, ERP processes and IoT-enabled monitoring, including city command-centre integration.",
+            "status": "verified"
+          }
+        ]
+      },
+      {
+        "id": "ch-pod",
+        "org": "POD Foundry",
+        "role": "Project Manager",
+        "dates": "November 2025 – present",
+        "about": "Manufacturing venture developing technology-enabled modular building solutions.",
+        "bullets": [
+          {
+            "id": "pod-1",
+            "lead": "Programme controls.",
+            "text": "Developed integrated programme controls for the 11-Leaf Tree.A project, covering UID-level installation sequencing, critical-path tracking and cross-functional dependencies.",
+            "status": "in-progress"
+          },
+          {
+            "id": "pod-2",
+            "lead": "Manufacturing systems.",
+            "text": "Re-engineered POD hierarchies and workflows across Kitchen, Bathroom, Mid-Rib and Envelope modules to support a repeatable production system.",
+            "target": "Target: one Leaf per day per shift.",
+            "status": "target"
+          },
+          {
+            "id": "pod-3",
+            "lead": "Greenfield planning and cost engineering.",
+            "text": "Contributed to the greenfield plant plan and investment DPR: production flow, capacity, equipment selection and capital-cost comparisons.",
+            "status": "in-progress"
+          },
+          {
+            "id": "pod-4",
+            "lead": "Digital and AI.",
+            "text": "Built a Copilot-based Tree Proforma Calculator and defined requirements for Azure DevOps issue tracking and ERP–BOM integration.",
+            "status": "verified"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "heading": "Selected business and transformation projects",
+    "items": [
+      {
+        "id": "prj-rewater",
+        "title": "Technology commercialisation: Sukriti",
+        "headline": "300+ deployments across seven states",
+        "challenge": "Two IIT Roorkee-originated technologies, Rewater® and Ecomitra®, had no route to institutional buyers.",
+        "intervention": "Co-led commercialisation, state-by-state market entry and delivery through government, PSU and CSR channels.",
+        "outcome": "Both technologies went into service for institutional customers, serving an estimated 7M+ users a year.",
+        "visual": "deployments"
+      },
+      {
+        "id": "prj-iocl",
+        "title": "Institutional funding and patented innovation",
+        "headline": "₹3.2 Cr R&D grant and three granted patents",
+        "challenge": "An early-stage venture with no prior PSU relationship needed development capital and credibility.",
+        "intervention": "Originated the engagement with Indian Oil and built the techno-commercial case for the Startup Innovation Scheme.",
+        "outcome": "Development funded without giving up equity, and a granted patent portfolio co-owned with IIT Roorkee and Indian Oil.",
+        "visual": "patents"
+      },
+      {
+        "id": "prj-structure",
+        "title": "Organisational transformation",
+        "headline": "From non-profit to for-profit company",
+        "challenge": "A non-profit structure limited commercial scale and the ability to take outside investment.",
+        "intervention": "Co-led the restructuring, supported by Deloitte-led due diligence.",
+        "outcome": "A for-profit company structure that had been through independent due diligence and could contract commercially.",
+        "visual": "structure"
+      },
+      {
+        "id": "prj-treea",
+        "title": "Strategic programme and digital transformation: POD Foundry",
+        "headline": "Programme controls for the 11-Leaf Tree.A programme",
+        "challenge": "A new modular venture had to turn design intent into a repeatable production and installation system.",
+        "intervention": "Set up UID-level programme controls, re-engineered POD hierarchies, contributed to facility planning and built digital tooling.",
+        "outcome": "An integrated plan for the programme, a working costing calculator, and defined requirements for issue tracking and ERP integration. One Leaf per day per shift is the target, in progress.",
+        "visual": "modules"
+      }
+    ]
+  },
+  "capabilities": {
+    "heading": "Leadership capabilities and continuous learning",
+    "items": [
+      {
+        "id": "cap-1",
+        "name": "Business strategy and commercial leadership",
+        "evidence": "Held full P&L responsibility for more than six years (₹7 Cr+) and prepared 15+ techno-commercial proposals for government programmes, Smart City SPVs and PSUs."
+      },
+      {
+        "id": "cap-2",
+        "name": "Enterprise transformation and strategic operations",
+        "evidence": "Built KPI and MIS reporting and the operating system for 200+ live sites; co-led the restructuring from non-profit to for-profit."
+      },
+      {
+        "id": "cap-3",
+        "name": "Technology commercialisation and venture development",
+        "evidence": "Took two IIT Roorkee-originated technologies from prototype to 300+ deployments across seven states."
+      },
+      {
+        "id": "cap-4",
+        "name": "Business operations and execution",
+        "evidence": "Built and led a 70+ person team; set up integrated planning and critical-path control for the 11-Leaf Tree.A programme."
+      },
+      {
+        "id": "cap-5",
+        "name": "Applied AI, automation and digital transformation",
+        "evidence": "Built a Copilot-based calculator and defined Azure DevOps and ERP–BOM requirements."
+      },
+      {
+        "id": "cap-6",
+        "name": "Executive leadership and stakeholder management",
+        "evidence": "Worked with government, PSU and CSR partners; originated a ₹3.2 Cr R&D grant from Indian Oil; co-led restructuring supported by Deloitte-led due diligence."
+      }
+    ],
+    "toolsHeading": "Tools",
+    "tools": [
+      "Odoo and Zoho ERP",
+      "Microsoft Project",
+      "Advanced Excel with macros",
+      "SPSS",
+      "AWS IoT Core",
+      "Trimble Connect",
+      "AutoCAD",
+      "Autodesk Inventor",
+      "Tekla",
+      "Azure DevOps",
+      "Claude, ChatGPT, Copilot and n8n"
+    ],
+    "learning": {
+      "heading": "Continuous Learning & Applied Innovation",
+      "text": "I treat new technology as an operating question: where does it remove delay, cost or rework in a real business? I pair formal study, an MBA at IIM Lucknow with strategic finance, with hands-on practice: workflow automation, Claude and Microsoft Copilot for analysis and reporting, and GitHub for version-controlled documentation. At POD Foundry this became a Copilot-based proforma calculator and the requirements for issue tracking and ERP integration. I am a business operator, not a software engineer. I define the problem, build or specify a first working version, and work with technical teams to make it hold in daily use."
+    }
+  },
+  "credentials": {
+    "heading": "Education, recognition and contact",
+    "education": [
+      "MBA (PGP-WE), IIM Lucknow",
+      "B.Tech, Civil Engineering, IIT Roorkee",
+      "International programme in AI and IoT, IÉSEG School of Management, Paris"
+    ],
+    "recognition": [
+      {
+        "text": "National Startup Award 2020, Government of India (DPIIT)"
+      },
+      {
+        "text": "DST and IIM Calcutta recognition, 2018"
+      },
+      {
+        "text": "MassChallenge Israel, 2017"
+      },
+      {
+        "text": "Publication: “Decentralized Wastewater Treatment in India”, CWE, 2017"
+      }
+    ],
+    "patentsHeading": "Patents",
+    "patents": [
+      {
+        "no": "358538",
+        "title": "Energy-Efficient On-Site Black Water Treatment System",
+        "year": "2021",
+        "coowner": "IIT Roorkee"
+      },
+      {
+        "no": "459071",
+        "title": "Automatic Flushing and Floor Cleaning System",
+        "year": "2023",
+        "coowner": "IIT Roorkee"
+      },
+      {
+        "no": "459421",
+        "title": "Toilet Choke Detection System",
+        "year": "2023",
+        "coowner": "Indian Oil Corporation"
+      }
+    ],
+    "contactLead": "Open to conversations on business leadership, strategic operations, venture building and technology commercialisation.",
+    "closing": "Open to building, scaling and transforming technology-led businesses through strategic leadership and entrepreneurial execution."
+  },
+  "applied": {
+    "heading": "Applied AI and digital innovation",
+    "intro": "Each case is labelled with what it is today: implemented, working prototype, requirements defined, or concept. Examples use my own work and no confidential employer data. No production deployment or measured savings are claimed.",
+    "items": [
+      {
+        "id": "app-calc",
+        "title": "Cost and pricing proforma calculator",
+        "status": "Implemented",
+        "problem": "Pricing a complex product or project from its component lines depended on one-off spreadsheets that were slow to repeat and hard to check.",
+        "contribution": "Built a Copilot-based Tree Proforma Calculator at POD Foundry.",
+        "tools": "Microsoft Copilot",
+        "applies": "Cost intelligence for any business that prices complex products or projects."
+      },
+      {
+        "id": "app-erp",
+        "title": "Issue tracking and ERP–BOM integration requirements",
+        "status": "Requirements defined",
+        "problem": "Design issues and changes did not reliably reach purchasing and production records, so teams worked from different versions of the facts.",
+        "contribution": "Defined the requirements for Azure DevOps issue tracking and ERP–BOM integration, working with engineering and ERP teams.",
+        "tools": "Azure DevOps, ERP",
+        "applies": "Workflow automation and enterprise integration for any business that connects information across several systems."
+      },
+      {
+        "id": "app-site",
+        "title": "This portfolio",
+        "status": "Working prototype",
+        "problem": "A CV and a website that stay consistent and correct.",
+        "contribution": "One content file generates both this page and the PDF CV, with every claim checked against a source before it is published.",
+        "tools": "Claude, HTML and CSS, Python build scripts",
+        "applies": "Management reporting and executive documents that must show the same verified facts everywhere."
+      }
+    ]
+  }
+}
