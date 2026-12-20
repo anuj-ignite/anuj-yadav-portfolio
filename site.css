@@ -43,7 +43,7 @@ a { color: inherit; }
 .topbar a:hover { color: #fff; }
 
 .hero { background: var(--ink); color: var(--sheet); padding: 40px 0 96px; }
-.hero-inner { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: clamp(32px, 6vw, 80px); align-items: center; }
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 6vw, 80px); align-items: center; }
 .hero h1 { font: 600 clamp(3.1rem, 8vw, 6.25rem)/1 var(--serif); letter-spacing: -0.015em; margin-bottom: 28px; }
 .positioning { display: flex; flex-wrap: wrap; gap: 6px 30px; margin-bottom: 36px; font-weight: 500; font-size: 0.98rem; color: var(--accent-lt); }
 .statement { font: 500 clamp(1.25rem, 2.1vw, 1.6rem)/1.4 var(--serif); max-width: 42ch; margin-bottom: 24px; }
@@ -55,7 +55,10 @@ a { color: inherit; }
 .btn-primary { background: var(--accent-lt); border-color: var(--accent-lt); color: var(--ink); font-weight: 600; }
 .btn-primary:hover { background: #86d6ca; }
 
-.hero-art { justify-self: end; width: 100%; max-width: 400px; }
+.hero-art { justify-self: end; width: 100%; max-width: 480px; }
+.collage { margin: 0; }
+.collage img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 14px 14px 0 var(--accent); }
+.collage-cap { margin-top: 26px; font-size: 0.82rem; line-height: 1.45; color: #9fb0c3; }
 .hero-grid { display: block; width: 100%; height: auto; }
 .g-line { stroke: var(--line-dark); stroke-width: 1; }
 .g-fill { fill: var(--accent-lt); }
@@ -144,6 +147,10 @@ a { color: inherit; }
 .closing { background: var(--ink); color: var(--sheet); padding: 96px 0 80px; }
 .closing h2 { font: 600 clamp(1.6rem, 2.4vw, 2rem)/1.2 var(--serif); }
 .cred-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 5vw, 64px); margin-top: 40px; }
+.rec-photos { display: flex; gap: 12px; margin-bottom: 16px; }
+.rec-photos figure { margin: 0; width: 132px; }
+.rec-photos img { display: block; width: 100%; height: auto; border-radius: 3px; border: 1px solid rgba(255, 255, 255, 0.18); }
+.rec-photos figcaption { margin-top: 5px; font-size: 0.74rem; line-height: 1.3; color: #9fb0c3; }
 .cred-grid h3 { font: 500 1.1rem/1.3 var(--serif); color: var(--accent-lt); margin-bottom: 12px; }
 .plain { display: grid; gap: 10px; color: rgba(242, 244, 243, 0.86); }
 .patents summary { cursor: pointer; color: var(--accent-lt); font-weight: 500; }
@@ -164,7 +171,7 @@ a { color: inherit; }
 @media (max-width: 900px) {
   .hero { padding-bottom: 64px; }
   .hero-inner { grid-template-columns: 1fr; }
-  .hero-art { justify-self: start; max-width: 260px; }
+  .hero-art { justify-self: start; max-width: 460px; padding-right: 14px; }
   .sheet { padding: 60px 0; }
   .split { grid-template-columns: 1fr; gap: 24px; }
   .chapter { grid-template-columns: 1fr; gap: 14px; }
