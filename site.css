@@ -44,6 +44,7 @@ a { color: inherit; }
 
 .hero { background: var(--ink); color: var(--sheet); padding: 40px 0 96px; }
 .hero-inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 6vw, 80px); align-items: center; }
+.hero-solo { grid-template-columns: minmax(0, 1fr); }
 .hero h1 { font: 600 clamp(3.1rem, 8vw, 6.25rem)/1 var(--serif); letter-spacing: -0.015em; margin-bottom: 28px; }
 .positioning { display: flex; flex-wrap: wrap; gap: 6px 30px; margin-bottom: 36px; font-weight: 500; font-size: 0.98rem; color: var(--accent-lt); }
 .statement { font: 500 clamp(1.25rem, 2.1vw, 1.6rem)/1.4 var(--serif); max-width: 42ch; margin-bottom: 24px; }
